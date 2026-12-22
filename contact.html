@@ -55,6 +55,13 @@ body.contact-page{background:#f3efe8}
 .cinfo a{border-bottom:1px solid #0004}
 .cinfo a:hover{border-color:var(--ink)}
 .eyes{position:fixed;left:50%;bottom:0;height:min(58vh,640px);width:auto;max-width:100%;transform:translateX(-50%);z-index:-1}
+@media(max-width:720px){
+.contact-page{overflow-x:hidden}
+.contact-page main{display:flex;flex-direction:column;min-height:100svh;padding-bottom:0}
+.contact-page .eyes{position:relative;left:37%;bottom:auto;transform:translateX(-50%);height:auto;width:190%;max-width:none;margin-top:auto;align-self:flex-start;z-index:auto;display:block}
+.cinfo ul{font-size:27px;gap:1.9rem}
+.cinfo{padding-top:1rem;padding-bottom:2rem}
+}
 footer{display:none}
 .cinfo{width:min(100%,520px);margin:0}
 .cinfo .meta{display:flex;justify-content:space-between;gap:1rem;font-size:9.5px;line-height:1.3;border-bottom:1px solid #0002;padding-bottom:.8rem;margin-bottom:1.8rem}
