@@ -1,0 +1,458 @@
+{
+ "and-then-i-woke-up": [
+  {
+   "src": "img/and-then-i-woke-up/01.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "Copy of IMG_0629.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/02.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0577.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0581.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/04.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0582.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/05.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0584.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/06.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0586.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/07.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0587.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0591.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/09.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0592.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/10.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0595.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/11.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0596.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/12.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0597.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/13.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0600.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/14.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0603.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/15.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0612.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/16.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0618.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/17.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0631.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/18.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0633.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/19.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0635.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/20.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0636.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/21.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0637.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/22.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "SI!.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/23.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "SI.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/24.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "SI_.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/25.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "SI\u00a7.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/26.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "Si2.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/27.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image0.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/28.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image1.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/29.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image2.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/30.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image3.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/31.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image4.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/32.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "image5.jpeg"
+  },
+  {
+   "src": "img/and-then-i-woke-up/33.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "si1.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/34.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "si4.HEIC"
+  },
+  {
+   "src": "img/and-then-i-woke-up/35.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "si6.HEIC"
+  }
+ ],
+ "the-uncanny-of-sorrows": [
+  {
+   "src": "img/the-uncanny-of-sorrows/01.jpg",
+   "w": 1600,
+   "h": 1068,
+   "orig": "L1.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/02.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0267.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/03.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0301.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/04.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0302.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/05.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0338.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/06.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0350.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/07.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0393.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/08.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0419.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/09.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0427.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/10.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0430.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/11.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0435.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/12.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0456.NEF"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/13.jpg",
+   "w": 800,
+   "h": 800,
+   "orig": "collage1.png"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/14.jpg",
+   "w": 800,
+   "h": 800,
+   "orig": "collageLol.png"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/15.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "eatmpita 1.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/16.jpg",
+   "w": 1131,
+   "h": 1600,
+   "orig": "estampa texto-1.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/17.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "estampa2.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/18.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "image1 (2).jpeg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/19.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "lolooll1(3).jpeg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/20.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "los.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/21.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "los2.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/22.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "los3jpg.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/23.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "los4jpg.jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/24.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "los5(1).jpg"
+  },
+  {
+   "src": "img/the-uncanny-of-sorrows/25.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "periodico.jpg"
+  }
+ ],
+ "mixed-media-works": [
+  {
+   "src": "img/mixed-media-works/01.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0605.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/02.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0611.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0613.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/04.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0617.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/05.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0634.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/06.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "IMG_0640.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/07.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_0641.HEIC"
+  },
+  {
+   "src": "img/mixed-media-works/08.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0009 - copia.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/09.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0014 - copia.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/10.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0122.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/11.jpg",
+   "w": 1067,
+   "h": 1600,
+   "orig": "_DSC0125.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/12.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0137.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/13.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0140.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/14.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0183.NEF"
+  },
+  {
+   "src": "img/mixed-media-works/15.jpg",
+   "w": 1600,
+   "h": 1067,
+   "orig": "_DSC0197.NEF"
+  }
+ ]
+}
