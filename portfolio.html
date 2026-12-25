@@ -42,6 +42,10 @@ body.portfolio-page main{display:grid;align-content:center;padding-top:calc(var(
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:calc(var(--pad)*1.6) var(--pad);margin-top:3rem}
 .gallery button{border:0;background:none;cursor:zoom-in;display:block;width:100%;padding:0}
 .gallery img{width:100%;height:min(82vh,760px);object-fit:contain;display:block}
+nav.more{display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;align-items:baseline;justify-content:center;margin:calc(var(--pad)*2.5) 0 var(--pad);padding-top:var(--pad);border-top:1px solid #0001}
+nav.more span{color:var(--mute)}
+nav.more a{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,28px);border-bottom:1px solid #0003}
+nav.more a:hover{border-color:var(--ink)}
 /* contact poster */
 body.contact-page{background:#f3efe8}
 .contact-page header{background:linear-gradient(#f3efe8 60%,#f3efe800)}
